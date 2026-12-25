@@ -1,0 +1,6 @@
+{
+  "name": "Blue-Grey Lilies — A Private Birthday Gift",
+  "description": "An intimate, cinematic interactive birthday experience with blooming blue-grey lilies, a personal letter, multilingual love notes, and a live two-player constellation game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
